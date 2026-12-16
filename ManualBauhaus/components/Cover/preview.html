@@ -1,0 +1,30 @@
+<!-- @dsCard height=360 -->
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Jost:wght@700&display=swap">
+<style>
+body{margin:0;background:var(--paper)}
+svg{display:block;width:960px;height:360px}
+.red{fill:var(--red)}.blue{fill:var(--blue)}.yellow{fill:var(--yellow)}.ink{fill:var(--ink)}
+.hair{fill:none;stroke:var(--ink);stroke-width:var(--stroke-hair)}
+.name{font:700 96px "Jost","Futura",system-ui,sans-serif;fill:var(--ink);letter-spacing:-.02em}
+.tag{font:400 14px "Inter",system-ui,sans-serif;fill:var(--ink-muted)}
+</style></head><body>
+<svg viewBox="0 0 960 360" xmlns="http://www.w3.org/2000/svg">
+<!--
+blocks: red 208x208 (space-8x2+16), blue circle r72, yellow quarter-disc r104, ink bar 64x216 (space-7 wide), ink dot r16
+arrangement: Bauhaus stack right of x=480; red square base, quarter-disc bites its lower corner, blue disc overlaps top-right, black slab anchors the edge
+pattern: literal motif (circle/quarter-circle from radius-circle) + two stroke-hair rules; chosen because the system is the circle-square-triangle Kandinsky set
+steps/radii: space-2 multiples, stroke-hair 1px, radius-circle (50%) discs, radius-none for squares
+-->
+<rect class="red" x="504" y="48" width="208" height="208"/>
+<path class="yellow" d="M712 312 L608 312 A104 104 0 0 1 712 208 Z"/>
+<circle class="blue" cx="688" cy="112" r="72"/>
+<rect class="ink" x="744" y="96" width="64" height="216"/>
+<circle class="hair" cx="760" cy="112" r="72"/>
+<circle class="ink" cx="884" cy="88" r="16"/>
+<line class="hair" x1="496" y1="208" x2="936" y2="208"/>
+<line class="hair" x1="848" y1="48" x2="848" y2="312"/>
+<text class="name" x="40" y="189">Manual</text>
+<text class="name" x="40" y="280">Bauhaus</text>
+<text class="tag" x="40" y="320">Claridad editorial con geometría Bauhaus.</text>
+</svg></body></html>
