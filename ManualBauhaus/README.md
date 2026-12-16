@@ -31,10 +31,10 @@ Sistema de diseño para manuales de usuario: la **claridad modular de una revist
 | --- | --- |
 | `paper` / `paper-2` | Ground de página / zonas secundarias |
 | `ink` | Texto, filetes, formas negras |
-| `red` | Peligro y acento mayor. Texto rojo: `red-text` |
+| `red` | Aviso y acento mayor. Texto rojo: `red-text` |
 | `blue` | Información, pasos numerados |
 | `blue-deep` | Campos grandes editoriales y enlaces (portadas, banda de índice) |
-| `yellow` | Atención y numeral de capítulo |
+| `yellow` | Advertencia y numeral de capítulo |
 
 - Máx. **3 colores** de bloque por página doble. El amarillo nunca lleva texto que no sea `ink`.
 - Texto de instrucciones siempre en `ink`; `ink-muted` solo para pies, marginalia, capítulo en el pie y números de página.
@@ -53,8 +53,8 @@ Sistema de diseño para manuales de usuario: la **claridad modular de una revist
 
 Cada nivel de aviso tiene una forma (Kandinsky) y una etiqueta, así que no depende del color:
 
-- **Cuadrado rojo** — Peligro
-- **Triángulo amarillo** — Atención
+- **Triángulo amarillo** — Advertencia (riesgo de lesión; único con el símbolo de alerta)
+- **Cuadrado rojo** — Aviso (datos, claves o daño material)
 - **Círculo azul** — Nota / información
 
 Flechas rectas negras (`.bm-next`, línea `stroke-rule` + punta) indican "continúa en…" y dirección de movimiento en figuras.
@@ -76,5 +76,5 @@ Flechas rectas negras (`.bm-next`, línea `stroke-rule` + punta) indican "contin
 - ✓ Un gesto geométrico por página; ✗ formas detrás del texto de pasos.
 - ✓ Avisos antes del paso afectado; ✗ avisos al final del capítulo.
 - ✓ Fotos B/N + un bloque de color; ✗ fotos a todo color sobre bloques de color.
-- ✓ Peligro = cuadrado + etiqueta; ✗ solo "texto rojo".
+- ✓ Aviso = cuadrado + etiqueta; ✗ solo "texto rojo".
 - ✓ Modo oscuro para pantalla (`dark`); papel e impresión siempre en `light`.
